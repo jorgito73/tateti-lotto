@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Tateti Lotto | Cyrcle Labs</title>
+    <style>
+        body { background: #0b0e11; color: #f0b90b; font-family: Arial; text-align: center; padding: 50px; }
+        .card { border: 2px solid #f0b90b; border-radius: 15px; padding: 20px; max-width: 500px; margin: auto; background: #1e2329; }
+        button { background: #f0b90b; color: black; border: none; padding: 15px 30px; border-radius: 5px; font-weight: bold; cursor: pointer; font-size: 1.1em; }
+    </style>
+</head>
+<body>
+    <h1>🎰 TATETI LOTTO</h1>
+    <div class="card">
+        <h3>Meta: 100M TTC</h3>
+        <p>Apostá con el Meme o BNB y ayudá a la quema del 5%.</p>
+        <button onclick="alert('Conectando MetaMask...')">CONECTAR METAMASK</button>
+        <br><br>
+        <button style="background: #2ebd85; color: white;">¡JUGAR YA!</button>
+    </div>
+</body>
+</html>
